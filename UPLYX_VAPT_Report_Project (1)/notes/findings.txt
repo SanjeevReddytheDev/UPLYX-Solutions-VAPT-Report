@@ -1,0 +1,5 @@
+Initial findings:
+- Ports 135, 139, 445 open
+- Checked against CVE and ExploitDB
+- No confirmed exploitable vulnerabilities found
+- No weak/default credentials identified
